@@ -45,9 +45,13 @@
 
 <h3>📲 Liên hệ:</h3> <br/>
 
-<a href="https://www.facebook.com/Leebask.KP/" title="Facebook" rel="nofollow">
+<a href="https://www.facebook.com/Leebask.K" title="Facebook" rel="nofollow">
       &ensp; <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Facebook-icon-1.png/600px-Facebook-icon-1.png" alt="fb" width="28px" height="28px" style="max-width: 100%;margin-left: 10px;">
        <p style="color: blue">Lê Khánh</p>
+</a>
+<a href="https://www.linkedin.com/in/le-khanh-leebask/" title="Linkedin" rel="nofollow">
+      &ensp; <img src="https://foxfio.com/wp-content/uploads/2024/01/LinkedIn_icon.svg.png" alt="fb" width="28px" height="28px" style="max-width: 100%;margin-left: 10px;">
+       <p style="color: blue">Linkedin</p>
 </a>
 <br/>
 <h3>👀view:</h3>
